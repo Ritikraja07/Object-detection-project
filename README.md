@@ -1,13 +1,12 @@
 # 🎯 Object Detection Final Year Project
 
-**Repository:** [GitHub Link](https://github.com/Ritikraja07/Object-detection-Final-year-project-.git)  
-**Live Demo:** [Click to Visit](https://object-detection-final-year-project.vercel.app/)
+**Repository:** [GitHub Link](https://github.com/Ritikraja07/Object-detection-project.git)  
 
 ---
 
 ## 🚀 Project Overview
 
-This project is a real-time object detection web application built as part of a final year engineering project. It allows users to upload an image and automatically detects and labels various objects using a pre-trained deep learning model.
+This project is an image-based object detection web application built as part of a final year engineering project. It allows users to upload an image and automatically detects and labels various objects using a pre-trained deep learning model.
 
 Object detection is a powerful computer vision technique widely used in autonomous vehicles, surveillance systems, and smart applications. This project demonstrates the integration of machine learning with a user-friendly web interface.
 
@@ -15,11 +14,10 @@ Object detection is a powerful computer vision technique widely used in autonomo
 
 ## 🧠 Key Features
 
-- Real-time object detection with bounding boxes and labels  
+- Object detection on uploaded images, with bounding boxes and labels  
 - Supports multiple object types  
 - User-friendly UI for uploading and processing images  
 - Lightweight, fast, and optimized for web  
-- Deployed online via Vercel for easy access and sharing
 
 ---
 
@@ -27,14 +25,14 @@ Object detection is a powerful computer vision technique widely used in autonomo
 
 - **Frontend:** HTML, CSS, JavaScript, Nextjs.
 - **Model Integration:** TensorFlow.js (COCO-SSD or similar)  
-- **Deployment:** Vercel  
-- **Optional Tools:** OpenCV.js, WebRTC (if extended for webcam)
+- **Deployment:** Not currently deployed (run locally)  
+- **Future/optional:** Webcam support using OpenCV.js/WebRTC is not currently implemented
 
 ---
 
 ## 🧭 How to Use
 
-1. Open the live app: [https://object-detection-final-year-project.vercel.app/](https://object-detection-final-year-project.vercel.app/)
+1. Run the app locally (see Run Locally below) and upload an image.
 
 2. The app detects objects and shows results with bounding boxes and labels.
 
@@ -43,12 +41,11 @@ Object detection is a powerful computer vision technique widely used in autonomo
 ## 📂 Project Structure
 
 ```
-/
+Object-detection-project/
+├── app/                  # Next.js app pages and layout
+├── components/           # UI components
 ├── public/               # Static files
-├── src/                  # Source code
-│   ├── components/       # UI components
-│   ├── model/            # Model logic and detection
-│   └── api/              # Optional API routes
+├── utils/                # Utility helpers
 ├── package.json
 └── README.md
 ```
@@ -58,8 +55,8 @@ Object detection is a powerful computer vision technique widely used in autonomo
 ## 💻 Run Locally
 
 ```bash
-git clone https://github.com/Ritikraja07/Object-detection-Final-year-project-.git
-cd Object-detection-Final-year-project-
+git clone https://github.com/Ritikraja07/Object-detection-project.git
+cd Object-detection-project
 npm install
 npm run dev
 ```
